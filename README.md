@@ -10,6 +10,8 @@ The split of work is deliberate:
 
 It merges ideas from three plugins: Matt Pocock's skills (grill, spec, tickets, tdd, PR and retro writing), superpowers (subagent-driven development with per-task review) and dev-fleet (hook-enforced safety, multi-repo coordination, architecture review). `docs/sdlc-plugin-comparison.md` explains what each contributes; `docs/specs/kinetic-sdlc-pipeline-design.md` is the design.
 
+Orbit ships its own overlays for the mattpocock skills (multi-repo specs without kinetic); see [Orbit's overlay guide](https://github.com/rcmendes/orbit/blob/main/docs/guides/overlays.md). kinetic stays independent of them.
+
 ## Contents
 
 - [Install](#install)
